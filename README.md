@@ -92,6 +92,33 @@
 
 ---
 
+<!-- ============ 行研经验（东吴证券实习 · 定性脱敏展示） ============ -->
+<p align="left">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="40" viewBox="0 0 560 40" role="img" aria-label="Equity Research">
+  <rect x="0" y="12" width="5" height="18" rx="2.5" fill="#4A7C6F"/>
+  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">行研经验 / Equity Research</text>
+  <rect x="500" y="20" width="50" height="2" fill="#DCE8E3"/>
+</svg>
+</p>
+
+> 东吴证券（香港）实习期间，聚焦大消费赛道，覆盖现制茶饮、休闲零食、餐饮连锁等方向。
+
+| 覆盖赛道 | 代表公司 / 课题 |
+|---------|---------------|
+| 现制茶饮 | 蜜雪冰城、霸王茶姬 等头部品牌深度研究 |
+| 休闲零食 | 万辰集团（零食量贩）、锅圈 等 |
+| 餐饮连锁 | 百胜中国、达势股份（达美乐中国）、百果园 等 |
+| 消费大盘 | 食品饮料、餐饮大盘数据追踪 |
+
+**主要工作内容**
+
+- **公司深度报告**：协助完成头部茶饮、零食量贩赛道的公司深度研究，梳理商业模式与竞争格局
+- **财务分析与建模**：搭建现金流量表 / 资产负债表 / 股本变动等财务模型与可比估值
+- **专家与管理层会议纪要**：参与并整理多场上市公司 / 专家电话会纪要（中英双语）
+- **赛道数据追踪**：持续跟踪餐饮大盘、茶饮、零食等消费数据
+
+---
+
 <!-- ============ 研究与竞赛 ============ -->
 <p align="left">
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="40" viewBox="0 0 480 40" role="img" aria-label="Projects">
