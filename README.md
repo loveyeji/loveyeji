@@ -181,6 +181,11 @@
 
 </details>
 
+<!-- 贪吃蛇贡献动画：由 .github/workflows/snake.yml 每日自动生成 -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/loveyeji/loveyeji/output/github-contribution-grid-snake.svg" alt="snake" />
+</p>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=loveyeji&color=4A7C6F&style=flat-square&label=访客" alt="views" />
 </p>
