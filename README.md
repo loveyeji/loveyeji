@@ -1,43 +1,52 @@
 <!-- =========================================================
  * GitHub 个人主页 README · 刘珂欣 LIU Kexin
- * 视觉方案：内联 SVG 自包含（不依赖外部图片服务），
- *           SVG 自带浅色底卡片，在 GitHub 亮色/暗色主题下均保持一致的鼠尾草绿视觉。
- * 使用：把本文件复制到 github.com/loveyeji/loveyeji 仓库根目录的 README.md。
+ * 自包含内联 SVG，无外部图片依赖，GitHub 亮/暗主题下视觉一致。
+ * 使用：复制到 github.com/loveyeji/loveyeji 仓库根目录 README.md
+ * 隐私：不放手机号、不放创业公司名与利润数字、不放第三方登录链接
  * ========================================================= -->
 
-<!-- ============ 首屏 Hero：自包含 SVG（替代易失效的 typing-svg） ============ -->
+<!-- ============ Hero 首屏（自包含 SVG） ============ -->
 <p align="center">
 <a href="https://github.com/loveyeji">
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Liu Kexin - FinTech Product, Business Analysis, Risk Strategy">
-  <rect x="0" y="0" width="1000" height="300" rx="20" fill="#F8F9FA"/>
-  <rect x="0" y="36" width="6" height="228" rx="3" fill="#4A7C6F"/>
-  <circle cx="742" cy="34" r="118" fill="#4A7C6F" opacity="0.08"/>
-  <circle cx="910" cy="268" r="104" fill="#6B998A" opacity="0.12"/>
-  <circle cx="672" cy="260" r="46" fill="#4A7C6F" opacity="0.06"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Liu Kexin">
+  <!-- 背景与装饰 -->
+  <rect x="0" y="0" width="1000" height="360" rx="24" fill="#F8F9FA"/>
+  <rect x="0" y="36" width="6" height="150" rx="3" fill="#4A7C6F"/>
+  <circle cx="880" cy="40" r="140" fill="#6B998A" opacity="0.10"/>
+  <circle cx="820" cy="120" r="60" fill="#4A7C6F" opacity="0.07"/>
+  <circle cx="940" cy="200" r="24" fill="#4A7C6F" opacity="0.10"/>
+  <circle cx="760" cy="30" r="8" fill="#6B998A" opacity="0.5"/>
 
-  <text x="40" y="82" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="42" font-weight="700" fill="#1A1A1A">LIU Kexin</text>
-  <text x="270" y="80" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" fill="#6B998A">刘珂欣</text>
-  <text x="40" y="118" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#4A7C6F">FinTech Product  ×  Business Analysis  ×  Risk Strategy</text>
-  <text x="40" y="151" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="14" fill="#4A4A4A">HKUST (Guangzhou)  ·  Financial Technology MPhil  ·  Class of 2028</text>
-  <text x="40" y="175" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="14" fill="#4A4A4A">HKUST  ·  BBA in Operations Management (Business Analytics Option)</text>
+  <!-- 姓名与定位 -->
+  <text x="40" y="88" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="46" font-weight="700" fill="#1A1A1A">LIU Kexin</text>
+  <text x="298" y="86" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" fill="#6B998A">刘珂欣</text>
+  <text x="40" y="124" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#4A7C6F">FinTech Product  ·  Business Analysis  ·  Risk Strategy</text>
+  <text x="40" y="156" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="14" fill="#4A4A4A">HKUST (Guangzhou)  ·  Financial Technology MPhil  ·  Class of 2028</text>
+  <text x="40" y="180" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="14" fill="#4A4A4A">HKUST  ·  BBA in Operations Management  (Business Analytics)</text>
 
-  <rect x="40" y="202" width="228" height="34" rx="17" fill="#E8EFEC"/>
-  <text x="56" y="224" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">kliuba@connect.ust.hk</text>
-  <rect x="280" y="202" width="184" height="34" rx="17" fill="#E8EFEC"/>
-  <text x="296" y="224" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">github.com/loveyeji</text>
-  <rect x="476" y="202" width="156" height="34" rx="17" fill="#4A7C6F"/>
-  <text x="490" y="224" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="12" fill="#FFFFFF">Open to Internship</text>
+  <!-- 联系与状态 chips -->
+  <rect x="40" y="204" width="230" height="34" rx="17" fill="#E8EFEC"/>
+  <text x="56" y="226" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">kliuba@connect.ust.hk</text>
+  <rect x="282" y="204" width="186" height="34" rx="17" fill="#E8EFEC"/>
+  <text x="298" y="226" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">github.com/loveyeji</text>
+  <rect x="480" y="204" width="158" height="34" rx="17" fill="#4A7C6F"/>
+  <text x="494" y="226" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="12" fill="#FFFFFF">Open to Internship</text>
 
-  <rect x="660" y="52" width="300" height="212" rx="14" fill="#FFFFFF" stroke="#ECECEC" stroke-width="1"/>
-  <text x="684" y="80" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#8C8C8C">AT A GLANCE</text>
-  <text x="684" y="112" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#4A7C6F">16% ↓</text>
-  <text x="684" y="130" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="12" fill="#4A4A4A">tail-risk estimation error</text>
-  <text x="684" y="164" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#4A7C6F">Top 20 / 10</text>
-  <text x="684" y="182" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="12" fill="#4A4A4A">national competition ranks</text>
-  <text x="684" y="216" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#4A7C6F">¥200k</text>
-  <text x="684" y="234" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="12" fill="#4A4A4A">startup net profit · 12 months</text>
-  <rect x="684" y="244" width="252" height="1" fill="#ECECEC"/>
-  <text x="684" y="260" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="11" fill="#8C8C8C">4 internships · 1 venture · 2 cities</text>
+  <!-- 底部指标条：三张卡并排 -->
+  <rect x="40" y="256" width="300" height="84" rx="14" fill="#FFFFFF" stroke="#ECECEC"/>
+  <rect x="40" y="256" width="300" height="4" rx="2" fill="#4A7C6F"/>
+  <text x="60" y="292" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4A7C6F">16% ↓</text>
+  <text x="60" y="314" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="12" fill="#4A4A4A">tail-risk estimation error (research)</text>
+
+  <rect x="350" y="256" width="300" height="84" rx="14" fill="#FFFFFF" stroke="#ECECEC"/>
+  <rect x="350" y="256" width="300" height="4" rx="2" fill="#6B998A"/>
+  <text x="370" y="292" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4A7C6F">Top 20 · 10</text>
+  <text x="370" y="314" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="12" fill="#4A4A4A">national competition ranks</text>
+
+  <rect x="660" y="256" width="300" height="84" rx="14" fill="#FFFFFF" stroke="#ECECEC"/>
+  <rect x="660" y="256" width="300" height="4" rx="2" fill="#9DBBAC"/>
+  <text x="680" y="292" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4A7C6F">4 roles</text>
+  <text x="680" y="314" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="12" fill="#4A4A4A">banking · equity research · growth ops</text>
 </svg>
 </a>
 </p>
@@ -45,17 +54,16 @@
 <p align="center">
   <a href="mailto:kliuba@connect.ust.hk"><img src="https://img.shields.io/badge/Email-kliuba@connect.ust.hk-4A7C6F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/loveyeji"><img src="https://img.shields.io/badge/GitHub-loveyeji-4A7C6F?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.canva.com/design/DAGlo9_0Yq4/tniuM22maX3xwkwvEf1DuQ/edit?utm_content=DAGlo9_0Yq4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"><img src="https://img.shields.io/badge/Portfolio-HKUST作品集-6B998A?style=flat-square&logo=canva&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
 
 <!-- ============ 教育背景 ============ -->
 <p align="left">
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="40" viewBox="0 0 520 40" role="img" aria-label="Education">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="40" viewBox="0 0 480 40" role="img" aria-label="Education">
   <rect x="0" y="12" width="5" height="18" rx="2.5" fill="#4A7C6F"/>
-  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">教育背景  /  Education</text>
-  <rect x="470" y="20" width="50" height="2" fill="#DCE8E3"/>
+  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">教育背景 / Education</text>
+  <rect x="430" y="20" width="50" height="2" fill="#DCE8E3"/>
 </svg>
 </p>
 
@@ -66,12 +74,12 @@
 
 ---
 
-<!-- ============ 实习与创业 ============ -->
+<!-- ============ 实习经历 ============ -->
 <p align="left">
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="40" viewBox="0 0 520 40" role="img" aria-label="Internship and Venture">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="40" viewBox="0 0 480 40" role="img" aria-label="Internship">
   <rect x="0" y="12" width="5" height="18" rx="2.5" fill="#4A7C6F"/>
-  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">实习与创业  /  Experience</text>
-  <rect x="470" y="20" width="50" height="2" fill="#DCE8E3"/>
+  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">实习经历 / Experience</text>
+  <rect x="430" y="20" width="50" height="2" fill="#DCE8E3"/>
 </svg>
 </p>
 
@@ -81,16 +89,15 @@
 | 2025.04 – 2025.07 | **东吴证券（香港）· 行研助理** | 消费行业上市公司财报分析与 Excel 估值建模；iFind 案头研究与专家访谈/业绩会双语纪要；参与撰写行业与公司报告 |
 | 2023.12 – 2024.02 | **久谦咨询 · 远程 PTA** | 案头研究与访谈记录修订；独立完成数据分析与报告撰写 |
 | 2022.11 – 2023.06 | **北京智乐活科技 · 用户运营实习生** | 抖音用户社群承接流程优化与兼职培训方案；数据化留存策略提升付费转化；输出视频/小红书内容运营方案 |
-| 2023.11 – 2024.12 | **郑州欣礼致文化传播有限公司 · 股东（创业）** | 艺人估值模型与推流策略优化，**12 个月净利润约 ¥20 万**；社媒代运营、内容引流与粉丝付费转化 |
 
 ---
 
 <!-- ============ 研究与竞赛 ============ -->
 <p align="left">
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="40" viewBox="0 0 520 40" role="img" aria-label="Research and Competitions">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="40" viewBox="0 0 480 40" role="img" aria-label="Projects">
   <rect x="0" y="12" width="5" height="18" rx="2.5" fill="#4A7C6F"/>
-  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">研究与竞赛  /  Projects</text>
-  <rect x="470" y="20" width="50" height="2" fill="#DCE8E3"/>
+  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">研究与竞赛 / Projects</text>
+  <rect x="430" y="20" width="50" height="2" fill="#DCE8E3"/>
 </svg>
 </p>
 
@@ -104,10 +111,10 @@
 
 <!-- ============ 技能与语言 ============ -->
 <p align="left">
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="40" viewBox="0 0 520 40" role="img" aria-label="Skills">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="40" viewBox="0 0 480 40" role="img" aria-label="Skills">
   <rect x="0" y="12" width="5" height="18" rx="2.5" fill="#4A7C6F"/>
-  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">技能与语言  /  Skills</text>
-  <rect x="470" y="20" width="50" height="2" fill="#DCE8E3"/>
+  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">技能与语言 / Skills</text>
+  <rect x="430" y="20" width="50" height="2" fill="#DCE8E3"/>
 </svg>
 </p>
 
@@ -128,12 +135,14 @@
 </svg>
 </p>
 
+---
+
 <!-- ============ 课外活动 ============ -->
 <p align="left">
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="40" viewBox="0 0 520 40" role="img" aria-label="Extracurricular">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="40" viewBox="0 0 480 40" role="img" aria-label="Beyond Class">
   <rect x="0" y="12" width="5" height="18" rx="2.5" fill="#4A7C6F"/>
-  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">课外活动  /  Beyond Class</text>
-  <rect x="470" y="20" width="50" height="2" fill="#DCE8E3"/>
+  <text x="18" y="27" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">课外活动 / Beyond Class</text>
+  <rect x="430" y="20" width="50" height="2" fill="#DCE8E3"/>
 </svg>
 </p>
 
@@ -143,31 +152,24 @@
 
 ---
 
-<!-- ============ 作品与证明材料 ============ -->
+<!-- ============ 作品与证明材料（仅公开链接，不含登录类/敏感链接） ============ -->
 <details>
-<summary>📎 作品与证明材料（点击展开：竞赛方案、证书、推文）</summary>
+<summary>📎 作品与证明材料（点击展开）</summary>
 
-#### 🏆 竞赛
-
-- **蒙牛校园创新大赛 · 完整参赛方案**（SharePoint，需 HKUST 账号登录）
-  https://hkustconnect-my.sharepoint.com/:p:/g/personal/ywuem_connect_ust_hk/EW-SHnpoMN5AvGhkM6YjDtYBKJ-EkuY0p4S__KxAYJgQLQ?e=0THjca
-- **香港社会创新公益案例大赛 · 方案页**（Canva）
-  https://www.canva.com/design/DAFSTCQExVQ/5oDPyrr8294ZqkCEQvVDtw/edit?utm_content=DAFSTCQExVQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
-- **HKUST Portfolio 完整作品集**
-  https://www.canva.com/design/DAGlo9_0Yq4/tniuM22maX3xwkwvEf1DuQ/edit?utm_content=DAGlo9_0Yq4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
-
-#### 🌱 课外活动推文存档（微信公众号）
+#### 课外活动推文存档（微信公众号，公开可访问）
 
 - **MSSS 本科部**：[活动推文](https://mp.weixin.qq.com/s/av1s7hY7YuFtvVbDASy16g) ｜ [活动推文](https://mp.weixin.qq.com/s/k51ExE67uvortOyKAp3jww) ｜ [人格舞会](https://mp.weixin.qq.com/s/gIFtrfIahUUMPc61kpIufw)
 - **BTP 白血病慈善项目**：[月报 1](https://mp.weixin.qq.com/s/GGB5V4C_-VnT7sEkEO686A) ｜ [月报 2](https://mp.weixin.qq.com/s/YjvJghAV6AW5TtKkP7hAtw) ｜ [月报 3](https://mp.weixin.qq.com/s/Z02JPH7uU2GE4O4LKBeiQA) ｜ [月报 4](https://mp.weixin.qq.com/s/W7mP2YZ_aXYHPzlDXt5xFg)
 - **节庆视觉与活动记录**：[节庆视觉](https://mp.weixin.qq.com/s/rVUop-_1yDasyePOEwDlCQ) ｜ [大型活动记录](https://mp.weixin.qq.com/s/Fa4TPXGJ-Tof3sjZmCJtPw) ｜ [志愿服务获奖](https://mp.weixin.qq.com/s/zp6x6SGE0_2MUnkT4JQKXQ)
 - **SOUND 研究会**：[TEA + CHAT 知识分享活动](https://mp.weixin.qq.com/s/gIFtrfIahUUMPc61kpIufw)
 
-> 说明：SharePoint 链接需 HKUST 账号登录，对外展示建议以作品集截图代替；微信公众号文章可公开访问。
+> 竞赛方案与证书扫描件请见简历附件 / 邮箱联系索取。
 
 </details>
 
-<!-- ============ 扩展数据面板（外部服务，失败不影响主页主体） ============ -->
+---
+
+<!-- ============ 扩展数据面板（外部服务，失败不影响主体） ============ -->
 <details>
 <summary>📊 扩展数据面板（GitHub Stats · 外部服务）</summary>
 
@@ -180,11 +182,6 @@
 </p>
 
 </details>
-
-<!-- 贪吃蛇贡献动画：由 .github/workflows/snake.yml 每日自动生成 -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/loveyeji/loveyeji/output/github-contribution-grid-snake.svg" alt="snake" />
-</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=loveyeji&color=4A7C6F&style=flat-square&label=访客" alt="views" />
