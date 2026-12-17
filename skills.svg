@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="96" viewBox="0 0 960 96" role="img" aria-label="Skill tags">
+  <rect x="0" y="4" width="118" height="32" rx="16" fill="#E8EFEC"/><text x="16" y="25" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">Excel / PPT 精通</text>
+  <rect x="128" y="4" width="72" height="32" rx="16" fill="#E8EFEC"/><text x="148" y="25" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">R 语言</text>
+  <rect x="210" y="4" width="96" height="32" rx="16" fill="#E8EFEC"/><text x="228" y="25" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">Excel VBA</text>
+  <rect x="316" y="4" width="74" height="32" rx="16" fill="#E8EFEC"/><text x="334" y="25" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">SAP 熟悉</text>
+  <rect x="400" y="4" width="80" height="32" rx="16" fill="#E8EFEC"/><text x="418" y="25" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">Python</text>
+  <rect x="490" y="4" width="64" height="32" rx="16" fill="#E8EFEC"/><text x="508" y="25" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">SQL</text>
+  <rect x="564" y="4" width="164" height="32" rx="16" fill="#E8EFEC"/><text x="580" y="25" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A7C6F">DeepSeek · CodeBuddy</text>
+
+  <rect x="0" y="44" width="104" height="32" rx="16" fill="#F0F2F5"/><text x="16" y="65" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A4A4A">普通话 · 母语</text>
+  <rect x="114" y="44" width="104" height="32" rx="16" fill="#F0F2F5"/><text x="130" y="65" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A4A4A">英语 · 流利</text>
+  <rect x="228" y="44" width="104" height="32" rx="16" fill="#F0F2F5"/><text x="244" y="65" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#4A4A4A">粤语 · 熟悉</text>
+  <rect x="342" y="44" width="166" height="32" rx="16" fill="#4A7C6F"/><text x="358" y="65" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13" fill="#FFFFFF">2028 届寒假实习 · 求职中</text>
+</svg>
