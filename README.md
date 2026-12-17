@@ -1,85 +1,85 @@
-![loveyeji · FinTech Product · AI Tools · Risk Strategy](https://raw.githubusercontent.com/loveyeji/loveyeji/main/hero.svg)
+![loveyeji · FinTech & AI Products · Risk research and product design](https://raw.githubusercontent.com/loveyeji/loveyeji/main/hero.svg)
 
 <p align="center">
-  <a href="https://github.com/loveyeji/robust-cvar-calibration"><strong>CVaR 研究</strong></a>　 ·　 <a href="https://github.com/loveyeji/tail-risk-group-project"><strong>回测工具</strong></a>　 ·　 <a href="https://github.com/loveyeji/tala-app"><strong>产品原型</strong></a>
+  <strong>How much can we trust a number?</strong><br>
+  我研究极端行情下的投资组合风险，也为财报分析设计能核对原文的 AI 工具。
 </p>
 
-<!-- ============ 教育背景 ============ -->
-## 教育背景 / Education
+## Selected work　精选作品
 
-| 时间 | 学校与项目 | 要点 |
-|------|-----------|------|
-| 2026.09 – 2028.06（预计） | **香港科技大学（广州）· 金融科技硕士** | 金融科技研究、金融科技统计方法 |
-| 2022.09 – 2026.06 | **香港科技大学 · 营运管理学士（商业分析方向）** | 公司财务、财务会计、商业建模与优化、商业统计、商业数据分析 |
+### 01　[Robust CVaR](https://github.com/loveyeji/robust-cvar-calibration)　尾部风险研究
 
----
+*How conservative should a risk estimate be?*
 
-<!-- ============ 实习经历 ============ -->
-## 实习经历 / Experience
+极端亏损很少出现，历史样本又有限，怎样判断风险上界是否过于保守？我用 Python 比较历史模拟法、参数法和极值理论方法，并用 SGLD 做稳健组合优化。
 
-| 时间 | 机构 · 角色 | 亮点 |
-|------|------------|------|
-| 2026.01 – 2026.06 | **星展银行科技中国（DBS Tech China）· PMO 实习生** | 支持银行中台系统开发与交付跟踪；协调印度、新加坡团队的双语会议与材料；定期汇报进度、风险与资源需求 |
-| 2025.04 – 2025.07 | **东吴证券（香港）· 行研助理** | 消费行业上市公司财报分析与 Excel 估值建模；iFind 案头研究与专家访谈/业绩会双语纪要；参与撰写行业与公司报告 |
-| 2023.12 – 2024.02 | **久谦咨询 · 远程 PTA** | 案头研究与访谈记录修订；独立完成数据分析与报告撰写 |
-| 2022.11 – 2023.06 | **北京智乐活科技 · 用户运营实习生** | 抖音用户社群承接流程优化与兼职培训方案；数据化留存策略提升付费转化；输出视频/小红书内容运营方案 |
+在公开的合成实验中，自动校准和固定参数得到的组合风险相近。自动校准把**风险上界与真实 CVaR 的平均差距从 0.00882 缩小到 0.00769**。这里比较的是估计的保守程度，实验使用模拟数据。
 
----
+[Simulation · 模拟代码](https://github.com/loveyeji/robust-cvar-calibration/blob/master/task2_simulation.py)　/　[Research note · 英文推导](https://github.com/loveyeji/robust-cvar-calibration/blob/master/TASK2_CHAPTER.md)　/　[Backtesting · 小组回测工具](https://github.com/loveyeji/tail-risk-group-project)
 
-<!-- ============ 行研经验（东吴证券实习 · 定性脱敏展示） ============ -->
-## 行研经验 / Equity Research
+### 02　[Financial AI Evaluation](https://github.com/loveyeji/loveyeji/blob/main/eval.cjs)　财报抽取评测
 
-> 东吴证券（香港）实习期间，聚焦大消费赛道，覆盖现制茶饮、休闲零食、餐饮连锁等方向。
+*Can a model tell missing revenue from zero revenue?*
 
-| 覆盖赛道 | 代表公司 / 课题 |
-|---------|---------------|
-| 现制茶饮 | 蜜雪冰城、霸王茶姬 等头部品牌深度研究 |
-| 休闲零食 | 万辰集团（零食量贩）、锅圈 等 |
-| 餐饮连锁 | 百胜中国、达势股份（达美乐中国）、百果园 等 |
-| 消费大盘 | 食品饮料、餐饮大盘数据追踪 |
+用六条模拟披露检查模型能否区分报告期、营收与交易额、预测值与实际值。金额和引文分别评分，让分析师能发现数字正确、引用却不存在的回答。
 
-**主要工作内容**
-
-- **公司深度报告**：协助完成头部茶饮、零食量贩赛道的公司深度研究，梳理商业模式与竞争格局
-- **财务分析与建模**：搭建现金流量表 / 资产负债表 / 股本变动等财务模型与可比估值
-- **专家与管理层会议纪要**：参与并整理多场上市公司 / 专家电话会纪要（中英双语）
-- **赛道数据追踪**：持续跟踪餐饮大盘、茶饮、零食等消费数据
-
----
-
-<!-- ============ 研究与竞赛 ============ -->
-## 研究与竞赛 / Projects
-
-| 项目 / 竞赛 | 角色 | 成果 |
-|------------|------|------|
-| **可靠尾部风险估计与稳健 CVaR 优化**（MPhil 研究项目） | 独立研究者 | 构建抽样稳定性 / 建模敏感性 / 分布偏移三维评估框架，对比 HS、参数法与 EVT-GPD；Python 实现 SGLD 稳健 CVaR 优化，小样本下尾部风险估计误差降低 **16%**；设计 5 组模拟场景验证，输出完整研究报告 |
-| **蒙牛校园创新大赛 · 数字新零售赛道**（2023.01） | 队长 | 主导 IoT 智慧门店全案策划与答辩，获 **全国 20 强** + **优秀方案录用邀约** |
-| **香港社会创新公益案例大赛**（2023.02） | 队员 | 设计大数据 + 区块链公益 App 解决香港住房难题，负责社媒传播，获 **全国 10 强** + **评委特别提名奖** |
-
----
-
-<!-- ============ 技能与语言 ============ -->
-## 技能与语言 / Skills
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/loveyeji/loveyeji/main/skills.svg" width="100%" alt="Python · SQL · R · Excel VBA · SAP · DeepSeek · CodeBuddy ｜ 普通话 · 英语 · 粤语" />
-</p>
-
----
-
-<!-- ============ 课外活动 ============ -->
-## 课外活动 / Beyond Class
-
-- **内地学生学者联谊会（MSSS）本科部 · 成员**（2022.09 – 2022.12）｜内地新生迎新、《新生指南》修订、歌唱/体育活动视觉设计
-- **BTP 白血病慈善项目（HKU）· 宣传组组长**（2022.09 – 2023.03）｜推文/海报/动画、月报与节庆视觉，支持医院探访与筹款
-- **SOUND 新发现研究会（HKUST）· 联合创始人 / 宣传秘书**（2022.12 – 2023.08）｜品牌视觉与社媒运营，参与社会创新案例赛，策划 TEA + CHAT 分享活动
-
----
-
-<!-- ============ 作品与证明材料（仅公开链接，不含登录类/敏感链接） ============ -->
 <details>
-<summary>📎 作品与证明材料（点击展开）</summary>
+<summary><strong>Try a case　·　点开查看一道评测题</strong></summary>
 
-[风险校准研究](https://github.com/loveyeji/robust-cvar-calibration) · [交互式回测](https://github.com/loveyeji/tail-risk-group-project) · [Tala 产品原型](https://github.com/loveyeji/tala-app) · [财报抽取评测（模拟数据）](https://github.com/loveyeji/loveyeji/blob/main/eval.cjs)
+> 2025 年上半年收入 900 万元，全年收入尚未披露。
+
+**Question**　What was the company’s actual revenue for the full year?
+
+**Expected output**　`{"id":"B","revenue":null,"quote":null}`
+
+半年报无法回答全年收入。填入零会把缺失值误记成真实业务结果，直接翻倍又会引入未经验证的季节性假设。
+
+在本仓库运行 `node eval.cjs --prompt` 获取全部题目。将模型返回的 JSON 数组保存为 `answers.json`，运行 `node eval.cjs answers.json` 查看逐条评分。
 
 </details>
+
+### 03　[Tala](https://github.com/loveyeji/tala-app)　用户研究与产品原型
+
+*What makes a good match beyond shared interests?*
+
+玩家说“希望有回应”，产品能怎么做？从用户自述中整理出沟通偏好和交往边界，把这些信息用在筛选标签和推荐理由里，让用户在发出邀请前就知道彼此为什么合拍。
+
+[Prototype · 查看界面](https://github.com/loveyeji/tala-app/tree/main/docs/screenshots)　·　Vue 3 / uni-app / Mock data
+
+## Experience　实践经历
+
+| Focus | 工作内容 |
+| --- | --- |
+| **Banking Technology**<br>银行科技 | 跟进消费金融系统交付，协调跨地区双语会议，统一需求评审模板，用看板标记进度风险和交付阻塞点。 |
+| **Equity Research**<br>证券研究 | 覆盖消费零售与连锁餐饮，分析财报、搭建估值模型，结合业绩会和访谈参与撰写公司报告。 |
+| **Consulting**<br>咨询分析 | 整理行业资料和访谈记录，独立完成数据分析与报告撰写。 |
+| **Growth Operations**<br>增长运营 | 梳理用户进入社群后的转化流程，改进培训材料和留存策略。 |
+
+<details>
+<summary><strong>Research desk　·　消费行业研究方法</strong></summary>
+
+- **Industry mapping**　追踪茶饮、休闲零售和餐饮大盘数据，对照不同品牌的商业模式与竞争格局。
+- **Financial modeling**　整理现金流量表、资产负债表与股本变动，建立可比公司估值模型。
+- **Evidence review**　把财报披露与双语业绩会、专家访谈纪要交叉核对，区分已披露数据和管理层预期。
+
+</details>
+
+## Background　教育与实践
+
+**Financial Technology** · 金融科技研究生阶段，研究方向为风险度量与稳健优化。<br>
+**Operations Management** · 本科主修营运管理，侧重商业分析与建模。
+
+<details>
+<summary><strong>Beyond research　·　产品竞赛与公益实践</strong></summary>
+
+- **Smart retail**　带队设计智慧门店方案，用电子价签和商家终端连接购物、客流与库存管理。
+- **Social innovation**　参与住房公益应用设计与传播，开展社区需求调研。
+- **Community**　参与学生社群运营、公益项目视觉设计与知识分享活动。
+
+</details>
+
+## Toolkit　工具与语言
+
+![Data · Python, SQL, R, Excel VBA. AI · DeepSeek, CodeBuddy, LLM evals. Research · iFind, valuation, backtesting.](https://raw.githubusercontent.com/loveyeji/loveyeji/main/skills.svg)
+
+Mandarin · 普通话（母语）　 /　 English · 英语（流利）　 /　 Cantonese · 粤语（熟悉）
