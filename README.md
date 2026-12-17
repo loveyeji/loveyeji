@@ -80,6 +80,6 @@
 
 ## Toolkit　工具与语言
 
-![Data · Python, SQL, R, Excel VBA. AI · DeepSeek, CodeBuddy, LLM evals. Research · iFind, valuation, backtesting.](https://raw.githubusercontent.com/loveyeji/loveyeji/main/skills.svg)
+![Data · Python, SQL, R, Excel VBA. AI · ChatGPT, Codex, Kimi, DeepSeek, CodeBuddy, LLM evals. Research · iFind, valuation, backtesting.](https://raw.githubusercontent.com/loveyeji/loveyeji/main/skills.svg)
 
 Mandarin · 普通话（母语）　 /　 English · 英语（流利）　 /　 Cantonese · 粤语（熟悉）

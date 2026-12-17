@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="198" viewBox="0 0 1000 198" font-family="Arial, Helvetica, sans-serif"><rect width="1000" height="198" rx="22" fill="#123b34"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="256" viewBox="0 0 1000 256" font-family="Arial, Helvetica, sans-serif"><rect width="1000" height="256" rx="22" fill="#123b34"/>
 <g transform="translate(30 19)"><text x="0" y="30" font-size="17" font-weight="600" fill="#9ce2c2">DATA</text>
 <rect x="185" width="175" height="44" rx="14" fill="#225348"/><text x="202" y="30" font-size="21" font-weight="500" fill="#f1fff7">Python</text>
 <rect x="374" width="175" height="44" rx="14" fill="#225348"/><text x="391" y="30" font-size="21" font-weight="500" fill="#f1fff7">SQL</text>
@@ -6,11 +6,14 @@
 <rect x="752" width="175" height="44" rx="14" fill="#225348"/><text x="769" y="30" font-size="21" font-weight="500" fill="#f1fff7">Excel VBA</text>
 </g>
 <g transform="translate(30 77)"><text x="0" y="30" font-size="17" font-weight="600" fill="#9ce2c2">AI TOOLS</text>
-<rect x="185" width="175" height="44" rx="14" fill="#225348"/><text x="202" y="30" font-size="21" font-weight="500" fill="#f1fff7">DeepSeek</text>
-<rect x="374" width="175" height="44" rx="14" fill="#225348"/><text x="391" y="30" font-size="21" font-weight="500" fill="#f1fff7">CodeBuddy</text>
-<rect x="563" width="175" height="44" rx="14" fill="#225348"/><text x="580" y="30" font-size="21" font-weight="500" fill="#f1fff7">LLM evals</text>
+<rect x="185" y="0" width="238" height="44" rx="14" fill="#225348"/><text x="202" y="30" font-size="21" font-weight="500" fill="#f1fff7">ChatGPT</text>
+<rect x="437" y="0" width="238" height="44" rx="14" fill="#225348"/><text x="454" y="30" font-size="21" font-weight="500" fill="#f1fff7">Codex</text>
+<rect x="689" y="0" width="238" height="44" rx="14" fill="#225348"/><text x="706" y="30" font-size="21" font-weight="500" fill="#f1fff7">Kimi</text>
+<rect x="185" y="58" width="238" height="44" rx="14" fill="#225348"/><text x="202" y="88" font-size="21" font-weight="500" fill="#f1fff7">DeepSeek</text>
+<rect x="437" y="58" width="238" height="44" rx="14" fill="#225348"/><text x="454" y="88" font-size="21" font-weight="500" fill="#f1fff7">CodeBuddy</text>
+<rect x="689" y="58" width="238" height="44" rx="14" fill="#225348"/><text x="706" y="88" font-size="21" font-weight="500" fill="#f1fff7">LLM evals</text>
 </g>
-<g transform="translate(30 135)"><text x="0" y="30" font-size="17" font-weight="600" fill="#9ce2c2">RESEARCH</text>
+<g transform="translate(30 193)"><text x="0" y="30" font-size="17" font-weight="600" fill="#9ce2c2">RESEARCH</text>
 <rect x="185" width="175" height="44" rx="14" fill="#225348"/><text x="202" y="30" font-size="21" font-weight="500" fill="#f1fff7">iFind</text>
 <rect x="374" width="175" height="44" rx="14" fill="#225348"/><text x="391" y="30" font-size="21" font-weight="500" fill="#f1fff7">Valuation</text>
 <rect x="563" width="175" height="44" rx="14" fill="#225348"/><text x="580" y="30" font-size="21" font-weight="500" fill="#f1fff7">Backtesting</text>
